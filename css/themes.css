@@ -1,0 +1,239 @@
+/* You have reached your usage limit. Copyright (C) 2026 miculpionier. GPL-3.0-or-later. */
+
+/* Two styles (warm, terminal), each with a light and a dark mode. */
+body[data-theme="warm"] {
+  --grip-shift: 0.5px;
+  --font-head: "Source Serif 4", Georgia, serif;
+  --font-ui: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+body[data-theme="terminal"] {
+  --grip-shift: -1.25px;
+  --font-head: "JetBrains Mono", ui-monospace, monospace;
+  --font-ui: "JetBrains Mono", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius: 4px;
+  --radius-sm: 3px;
+}
+
+body[data-theme="warm"][data-mode="light"] {
+  color-scheme: light;
+  --bg: #f4f0e6;
+  --surface: #fbf9f4;
+  --surface-2: #efe9dc;
+  --text: #2a251f;
+  --muted: #6b6357;
+  --border: #e0d8c7;
+  --grid: #ebe4d6;
+  --accent: #aa5333;
+  --accent-ink: #ffffff;
+  --accent-soft: #f3dfd3;
+  --good: #3b7542;
+  --warn: #955f10;
+  --bad: #b03d29;
+  --focus: #b85a37;
+  --shadow: 0 1px 2px rgba(60, 40, 20, 0.06), 0 6px 20px rgba(60, 40, 20, 0.06);
+  --overlay: rgba(42, 37, 31, 0.45);
+  --c1: #c15f3c;
+  --c2: #3d6f8e;
+  --c3: #6b8f3c;
+  --c4: #a0749c;
+  --c5: #c8a04a;
+  --c6: #5f5a52;
+  --c7: #2f8f86;
+  --c8: #8c6d4f;
+}
+
+body[data-theme="warm"][data-mode="dark"] {
+  color-scheme: dark;
+  --bg: #1c1916;
+  --surface: #25211d;
+  --surface-2: #2f2a24;
+  --text: #ece5d9;
+  --muted: #a99f91;
+  --border: #3c352d;
+  --grid: #322c26;
+  --accent: #e07c55;
+  --accent-ink: #1c1916;
+  --accent-soft: #4a2e21;
+  --good: #86b97f;
+  --warn: #ddaa55;
+  --bad: #e57a63;
+  --focus: #e07c55;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --overlay: rgba(0, 0, 0, 0.6);
+  --c1: #e07c55;
+  --c2: #6fa3c4;
+  --c3: #9cbf6a;
+  --c4: #c79ac2;
+  --c5: #e0bd6b;
+  --c6: #a59d91;
+  --c7: #5cc2b8;
+  --c8: #c49a73;
+}
+
+body[data-theme="terminal"][data-mode="light"] {
+  color-scheme: light;
+  --bg: #f2f4f1;
+  --surface: #ffffff;
+  --surface-2: #e8ece7;
+  --text: #18201b;
+  --muted: #57645b;
+  --border: #cdd6cf;
+  --grid: #e1e7e2;
+  --accent: #1d7f3e;
+  --accent-ink: #ffffff;
+  --accent-soft: #d6eedc;
+  --good: #1d7f3e;
+  --warn: #996300;
+  --bad: #b8362a;
+  --focus: #1d7f3e;
+  --shadow: none;
+  --overlay: rgba(10, 20, 14, 0.45);
+  --c1: #1d7f3e;
+  --c2: #2f6fb0;
+  --c3: #a77800;
+  --c4: #8a4fc4;
+  --c5: #c0392b;
+  --c6: #66736b;
+  --c7: #10928b;
+  --c8: #8a7a1f;
+}
+
+body[data-theme="terminal"][data-mode="dark"] {
+  color-scheme: dark;
+  --bg: #0c0e0f;
+  --surface: #131618;
+  --surface-2: #1a1e21;
+  --text: #d8ddd9;
+  --muted: #8e9792;
+  --border: #262c30;
+  --grid: #1f2427;
+  --accent: #46c26a;
+  --accent-ink: #07110a;
+  --accent-soft: #15301d;
+  --good: #46c26a;
+  --warn: #d9a441;
+  --bad: #ef6a5a;
+  --focus: #46c26a;
+  --shadow: none;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --c1: #46c26a;
+  --c2: #5aa9e6;
+  --c3: #d9a441;
+  --c4: #c77dff;
+  --c5: #ef6a5a;
+  --c6: #9aa5a0;
+  --c7: #3fd0c9;
+  --c8: #e0e0a0;
+}
+
+/* Tones for the warm style. Neutral is darker, less warm and plainer; cool leans gray and blue. */
+body[data-theme="warm"][data-tone="neutral"][data-mode="light"] {
+  --bg: #eeede8;
+  --surface: #fafaf7;
+  --surface-2: #e6e4dd;
+  --text: #1f1e1c;
+  --muted: #5e5b54;
+  --border: #d9d6cd;
+  --grid: #e4e1d9;
+  --accent: #a55134;
+  --accent-ink: #ffffff;
+  --accent-soft: #eedbd1;
+  --focus: #c2603e;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --radius: 10px;
+  --radius-sm: 7px;
+}
+
+body[data-theme="warm"][data-tone="neutral"][data-mode="dark"] {
+  --bg: #1f1e1d;
+  --surface: #2a2927;
+  --surface-2: #343330;
+  --text: #ebeae5;
+  --muted: #a29f97;
+  --border: #403f3b;
+  --grid: #353431;
+  --accent: #d97757;
+  --accent-ink: #1f1e1d;
+  --accent-soft: #46302a;
+  --focus: #d97757;
+  --shadow: none;
+  --radius: 10px;
+  --radius-sm: 7px;
+}
+
+body[data-theme="warm"][data-tone="cool"][data-mode="light"] {
+  --bg: #edf0f3;
+  --surface: #fafbfc;
+  --surface-2: #e3e7ec;
+  --text: #1c2430;
+  --muted: #586271;
+  --border: #d3d9e1;
+  --grid: #e1e6ec;
+  --accent: #3a63a6;
+  --accent-ink: #ffffff;
+  --accent-soft: #d9e3f3;
+  --focus: #3a63a6;
+  --shadow: 0 1px 2px rgba(20, 30, 50, 0.06), 0 6px 20px rgba(20, 30, 50, 0.05);
+}
+
+body[data-theme="warm"][data-tone="cool"][data-mode="dark"] {
+  --bg: #14181e;
+  --surface: #1b2028;
+  --surface-2: #242a33;
+  --text: #e2e7ee;
+  --muted: #97a1af;
+  --border: #303845;
+  --grid: #252c36;
+  --accent: #7aa1e2;
+  --accent-ink: #0f141a;
+  --accent-soft: #1f2f4d;
+  --focus: #7aa1e2;
+  --shadow: none;
+}
+
+/* High contrast: stronger secondary text and borders in every style */
+body[data-contrast="high"][data-theme][data-mode] {
+  --muted: color-mix(in srgb, var(--text) 84%, var(--bg));
+  --border: color-mix(in srgb, var(--text) 32%, var(--bg));
+  --grid: color-mix(in srgb, var(--text) 18%, var(--bg));
+}
+
+body[data-contrast="high"][data-theme][data-mode][data-tone] {
+  --muted: color-mix(in srgb, var(--text) 84%, var(--bg));
+  --border: color-mix(in srgb, var(--text) 32%, var(--bg));
+  --grid: color-mix(in srgb, var(--text) 18%, var(--bg));
+}
+
+/* Colorblind-safe palette (Okabe and Ito): charts, and good and bad colors that differ in more than hue. */
+body[data-palette="cb"][data-theme][data-tone][data-mode="light"] {
+  --c1: #006fad;
+  --c2: #e69f00;
+  --c3: #009e73;
+  --c4: #cc79a7;
+  --c5: #56b4e9;
+  --c6: #af4d00;
+  --c7: #000000;
+  --c8: #b8a200;
+  --good: #006fad;
+  --bad: #af4d00;
+  --warn: #8d6100;
+}
+
+body[data-palette="cb"][data-theme][data-tone][data-mode="dark"] {
+  --c1: #56b4e9;
+  --c2: #e69f00;
+  --c3: #2fc39a;
+  --c4: #e09ac3;
+  --c5: #9fd4f5;
+  --c6: #ff7a2e;
+  --c7: #f0f0f0;
+  --c8: #f0e442;
+  --good: #56b4e9;
+  --bad: #ff7a2e;
+  --warn: #f0e442;
+}
